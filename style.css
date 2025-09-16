@@ -1,0 +1,98 @@
+@font-face {
+    font-family: "SimpsonFont";
+    src: url(Simpson/Simpsonfont.otf);
+}
+
+body {
+    background-color: rgba(254,210,1,255);
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    background-color: rgba(254,210,1,255);
+    text-align: center;
+    padding: 20px;
+    font-family: "SimpsonFont";
+    grid-area: header;
+}
+
+a {
+    text-decoration: none;
+    color: #470505;
+    font-family: "SimpsonFont", Arial, sans-serif;
+    font-size: 18px;
+    margin: 0 15px;
+}
+
+.logo {
+    grid-area: logo;
+}
+
+.banner {
+    grid-area: banner;
+}
+.nav {
+    grid-area: nav;
+    text-align: center;
+    padding: 10px 0;
+    border-color:#470505;
+    border-style: solid;
+    border-width: 2px 0;
+}
+.content {
+    grid-area: content;
+}
+p {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #470505;
+    padding: 20px;
+}
+.tiedot {
+    border-color: black;
+    border-style: solid;
+    margin: 10px;
+    padding-left: 1rem;
+}
+.tiedot1 {
+    grid-area: tiedot;
+    text-align: left;
+}
+
+.container {
+    display: grid;
+    grid-template-areas:
+        "logo header header"
+        "nav nav nav"
+        "banner banner banner"
+        "content content tiedot";
+}
+.container-springfield {
+    display: grid;
+    grid-template-areas:
+        "logo header header"
+        "nav nav nav"
+        "banner banner banner"
+        "content content content";
+}
+.paikat {
+    grid-area: content;
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+.Sisällä {
+    background-size: cover;
+    background-position: center;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 20px;
+}
+
+.Sisällä div :hover {
+    transform: scale(1.05);
+    transition: transform 0.3s;
+}
+
