@@ -42,6 +42,7 @@ a {
 }
 .content {
     grid-area: content;
+    
 }
 p {
     font-family: Arial, sans-serif;
@@ -55,10 +56,38 @@ p {
     border-style: solid;
     margin: 10px;
     padding-left: 1rem;
+    grid-area: tiedot;
+    text-align: left;
 }
 .tiedot1 {
     grid-area: tiedot;
     text-align: left;
+}
+
+.tiedotimg {
+    grid-area: tiedotimg;
+    text-align: left;
+    width: 300px;
+    height: auto;
+}
+
+.kuva {
+    border-color: black;
+    border-style: solid;
+    border-width: 3px;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+.nav2 {
+    grid-area: nav;
+    text-align: left;
+    display: flex;
+    padding: 10px 0;
+}
+.nav2 a:hover {
+    background-color: #000000;
+    color: white;
 }
 
 .container {
@@ -84,15 +113,36 @@ p {
     padding: 20px;
 }
 .Sisällä {
-    background-size: cover;
-    background-position: center;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    grid-gap: 20px;
+    justify-content: space-around;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    padding-top: 1rem;
 }
 
 .Sisällä div :hover {
     transform: scale(1.05);
     transition: transform 0.3s;
+}
+.Sisällä img {
+    border: 2px solid #470505;
+    border-radius: 10px;
+}
+
+.container-hahmot {
+    display: grid;
+    grid-template:
+     "logo header header" 
+     "nav nav nav" 
+     "tiedotimg content content";
+}
+
+.container_characterinfo {
+    display: grid;
+    margin: 10rem;
+    margin-top: 3rem;
+    grid-template:
+     "nav nav nav"
+     "content content content";
 }
 
