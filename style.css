@@ -25,6 +25,10 @@ a {
     margin: 0 15px;
 }
 
+h1 {
+    font-family: "simpsonfont", Arial, sans-serif;
+}
+
 .logo {
     grid-area: logo;
 }
@@ -40,9 +44,27 @@ a {
     border-style: solid;
     border-width: 2px 0;
 }
+
+.nav a:hover {
+    background-color: #000000;
+    color: white;
+}
+
+.Viesti-Alue {
+    margin: 20px;
+    font-family: Arial, sans-serif;
+    color: #470505;
+}
+
+.br {
+    background-color: #000000;
+    height:3px; 
+    width:100%;
+}
+
 .content {
     grid-area: content;
-    
+    flex-grow: 1;
 }
 p {
     font-family: Arial, sans-serif;
@@ -66,9 +88,10 @@ p {
 
 .tiedotimg {
     grid-area: tiedotimg;
-    text-align: left;
-    width: 300px;
-    height: auto;
+    margin: 0; 
+    gap: 10px;
+    width: 100%; 
+    display: block; 
 }
 
 .kuva {
@@ -88,6 +111,14 @@ p {
 .nav2 a:hover {
     background-color: #000000;
     color: white;
+}
+
+.container-chat {
+    display: grid;
+    grid-template-areas:
+        "logo header header"
+        "nav nav nav"
+        "content content content"
 }
 
 .container {
@@ -131,17 +162,26 @@ p {
 
 .container-hahmot {
     display: grid;
-    grid-template:
-     "logo header header" 
-     "nav nav nav" 
-     "tiedotimg content content";
+    grid-template-areas:
+        "logo header header header"
+        "nav nav nav nav"
+        "tiedotimg content content content";
+    grid-template-columns: 250px 1fr; 
+    gap: 8px; 
+    padding: 20px;
+    align-items: start; 
+    
 }
 
 .container_characterinfo {
     display: grid;
-    margin: 10rem;
+    border-color: black;
+    border-style: solid;
+    border-width: 3px;
+    border-radius: 10px;
     margin-top: 3rem;
-    grid-template:
+    margin-left: 3rem;
+    grid-template-areas:
      "nav nav nav"
      "content content content";
 }

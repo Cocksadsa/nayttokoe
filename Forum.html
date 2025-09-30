@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <title>Forum</title>
+    <meta name="author" content="Eemil Luukkainen">
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="/style.css">
+    <script src="Forum.js" defer></script>
+</head>
+<body>
+    <div class="container-chat">
+        <div class="header"><a href="Etusivu.html"><h1 style="color: #e6be1e;">The Simpsons Page<a></h1></div>
+        <div class="logo" style="display: flex; justify-content: center;"><img src="/kuvat/logo.svg" height="200" width="360" alt="Logo"></div>
+        <div class="nav">
+            <a href="/Springfield.html">Springfield</a>
+            <a href="/Hahmot.html">Hahmot</a>
+            <a href="/Forum.html">Forum</a>
+        </div>
+    <div class="content">
+        <button class="AvaaForm" onclick="AvaaForm()">Uusi viesti</button>
+        <dialog id="Vuoropuhelu">
+            <form method="dialog">
+                <div style="display: flex; flex-direction: column; margin-bottom: 12px;">
+                    <div style="display: flex; align-items: center;">
+                        <label for="Nimi" style="width: 80px;">Nimi:</label>
+                        <input type="text" id="Nimi" name="Nimi" style="flex: 1;">
+                    </div>
+                    <div style="display: flex; align-items: center;">
+                        <label for="title" style="width: 80px;">Otsikko:</label>
+                        <input type="text" id="title" name="title" style="flex: 1;">
+                    </div>
+                </div>
+
+                <label for="Viesti">Viesti:</label><br>
+                <textarea id="Viesti" name="Viesti" rows="4" cols="50"></textarea><br>
+
+                <button type="submit" onclick="LisaaViesti()">Lähetä</button>
+                <button type="button" onclick="SuljeForm()">Peruuta</button>
+            </form>
+        </dialog>
+        <h3 class="Viesti-Alue" id="ViestiAlue">
+        </h3>
+    </div>
+</div>
+</body>
+</html>
